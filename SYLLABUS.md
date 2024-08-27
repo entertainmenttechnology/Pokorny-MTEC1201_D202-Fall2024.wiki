@@ -19,6 +19,7 @@ Modality:	In-Person
 Location:	V-103B, Voorhees Hall
 
 Professor:	Ian Pokorny
+
 Email:		[IPokorny@citytech.cuny.edu](mailto:IPokorny@citytech.cuny.edu)
 
 Discord:	check your email for invite link
