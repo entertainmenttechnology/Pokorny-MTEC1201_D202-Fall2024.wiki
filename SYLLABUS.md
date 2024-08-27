@@ -130,3 +130,106 @@ Part II. Inclusivity Statement It is my intent that students from all diverse ba
 ## COURSE SCHEDULE / CALENDAR
 
 The topics and schedule are subject to change as needed. Assignment details and requirements are announced in class and posted to our GitHub Wiki each week.
+
+### 9/3 - SESSION 1
+TOPIC
+Introductions
+Course Overview
+What is Computational Art and Design?
+### 9/10 - SESSION 2
+TOPIC
+Drawing with Algorithms: Instructions-Based Art and Design
+TECHNIQUE
+Introduction to programming environment and related tools
+Introduction to programming structure, comments, syntax
+Drawing: coordinates, points, lines, graphics primitives, colors
+### 9/17 - SESSION 3
+TOPIC
+Interactive Images and User Input
+Starting to define our terms: interactive, reactive/responsive, participatory, dynamic, generative
+TECHNIQUE
+Program flow: setup and draw, code blocks
+Variables- data types, declaration, initialization
+Variable scope (global, block, function)
+Operators: arithmetic (including modulus), boolean, comparison
+Basic user input using mouse and keyboard
+### 9/24 - SESSION 4
+TOPIC
+The "If" Conditions for Interactivity
+Creating Uncertainty
+TECHNIQUE
+Conditional statements
+Random function
+Event functions
+Flow charting and designing for interactivity
+### 10/1 - SESSION 5
+TOPIC
+Time-Based Media, Strategies for Animation
+Introduction to Midterm Projects
+TECHNIQUE
+Loading external media assets: images and fonts
+Working with motion: speed, direction, translation, easing, and interpolation
+Variable incrementation and de-incrementation
+System clock, millis(), one-time + repeating timers
+### 10/8 - SESSION 6
+TOPIC
+Functions and Modularity
+Programming State Changes Part 1
+Interface review- graphical buttons, overlay triggers, etc.
+TECHNIQUE
+Creating user-defined functions
+Function arguments and parameters
+Return statement
+Coding state changes
+### 10/15 - NO CLASS
+### 10/22 - SESSION 7
+TOPIC
+Review and Special Topics Related to Midterm (By Request)
+Playtesting Midterm WIP
+TECHNIQUE
+Review and special topics
+### 10/29 - SESSION 8
+TOPIC
+Midterm Project Presentations
+TECHNIQUE
+Critique of Midterm Projects
+### 11/5 - SESSION 9
+TOPIC
+Iteration + Patterns
+TECHNIQUE
+While and For loops
+### 11/12 - SESSION 10
+TOPIC
+Storing Data in Arrays
+TECHNIQUE
+Working with Arrays
+### 11/19 - SESSION 11
+TOPIC
+Introduction to Object Oriented Programming
+Introduction to Final Projects
+TECHNIQUE
+Objects and classes
+Constructor and methods
+Arrays of objects
+### 11/26 - SESSION 12 
+TOPIC
+OOP "Remix" / OOP Review Continued
+Working with Libraries
+p5 Sound Library
+TECHNIQUE
+Constructing and deconstructing OOP classes, Continued
+Implementing libraries
+### 12/3 - SESSION 13
+TOPIC
+Special Topic: Detecting Image Intersection and "Collision Detection" for Games
+Special Topics TBD / Review
+TECHNIQUE
+"Simple" and OOP collision techniques
+TBD
+### 12/10 - SESSION 14
+TOPIC
+Playtesting and Work-in-Progress Critiques for Final Projects
+Special Topics TBD / Review
+### 12/17 - SESSION 15
+TOPIC
+FINAL PROJECTS DUE: Project Presentations / Critiques
