@@ -12,7 +12,7 @@ Fall 2024
 
 ## COURSE INFORMATION
 
-When: 	        Friday, 2:15 PM - 5:35 PM
+When: 	        Tuesday, 10:00 AM - 1:20 PM
 
 Modality:	In-Person
 
