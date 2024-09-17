@@ -147,7 +147,6 @@ TECHNIQUE
 ### 9/17 - SESSION 3
 TOPIC
 * Interactive Images and User Input
-* Starting to define our terms: interactive, reactive/responsive, participatory, dynamic, generative
 TECHNIQUE
 * Program flow: setup and draw, code blocks
 * Variables- data types, declaration, initialization
