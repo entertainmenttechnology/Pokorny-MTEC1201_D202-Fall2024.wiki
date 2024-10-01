@@ -21,7 +21,7 @@ Building upon your chosen theme, create a responsive sketch in p5.js including:
 * You may use the previous assignments as a starting point, or begin a completely new sketch.   
 * Include as a comment at the top of your sketch: your name, title, theme, any instructions for the user.    
   
-Save the completed sketch as "SS4_[FirstName + Last Initial]" (for example, "SS4_IanP"). Submit to our OpenProcessing Class Site "SS4" collection **before the beginning of class on 10/18**.      
+Save the completed sketch as "SS4_[FirstName + Last Initial]" (for example, "SS4_IanP"). Submit to our OpenProcessing Class Site "SS4" collection **before the beginning of class on 10/8**.      
   
 ## **Supplemental / Optional...**   
 For going further, check out:  
