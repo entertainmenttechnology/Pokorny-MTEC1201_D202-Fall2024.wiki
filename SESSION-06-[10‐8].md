@@ -4,7 +4,7 @@
 ### **Familiarize Yourself with the following...**            
     
 * creating user-defined [functions](https://www.w3schools.com/js/js_functions.asp)   
-* [return](https://p5js.org/reference/#/p5/return)     
+* [return](https://www.w3schools.com/jsref/jsref_return.asp)     
 * implementing state changes
 
 ### **Midterm Project WIP**    
