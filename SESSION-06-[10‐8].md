@@ -1,5 +1,6 @@
 ## Due Wednesday, 10/22
 
+_REMINDER: No Class on Tuesday 10/15_
 
 ### **Familiarize Yourself with the following...**            
     
