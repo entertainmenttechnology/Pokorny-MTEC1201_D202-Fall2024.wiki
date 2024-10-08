@@ -1,4 +1,4 @@
-## Due Wednesday, 3/22
+## Due Wednesday, 10/22
 
 
 ### **Familiarize Yourself with the following...**            
@@ -12,7 +12,7 @@
 Your first midterm work in progress sketch is due before class on 3/20. See the [Midterm Project]() requirements for more details. There is no additional short study assignment for this week.  
 
 ### **Recommended:**   
-Watch these Coding Train Videos on functions:
+Watch these Coding Train Videos on Functions:
 * [Function Basics](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)
 * [Function Parameters & Arguments](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/2-arguments)
 * [Functions & Return](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/3-return)
