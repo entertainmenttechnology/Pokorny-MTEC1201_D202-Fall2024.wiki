@@ -1,4 +1,4 @@
-## Due Wednesday, 10/22
+## Due Tuesday, 10/22
 
 _REMINDER: No Class on Tuesday 10/15_
 
