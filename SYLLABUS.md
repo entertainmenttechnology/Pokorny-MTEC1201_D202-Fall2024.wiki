@@ -140,6 +140,7 @@ TOPIC
 ### 9/10 - SESSION 2
 TOPIC
 * Drawing with Algorithms: Instructions-Based Art and Design
+
 TECHNIQUE
 * Introduction to programming environment and related tools
 * Introduction to programming structure, comments, syntax
@@ -147,6 +148,7 @@ TECHNIQUE
 ### 9/17 - SESSION 3
 TOPIC
 * Interactive Images and User Input
+
 TECHNIQUE
 * Program flow: setup and draw, code blocks
 * Variables- data types, declaration, initialization
@@ -157,6 +159,7 @@ TECHNIQUE
 TOPIC
 * The "If" Conditions for Interactivity
 * Creating Uncertainty
+
 TECHNIQUE
 * Conditional statements
 * Random function
@@ -166,6 +169,7 @@ TECHNIQUE
 TOPIC
 * Time-Based Media, Strategies for Animation
 * Introduction to Midterm Projects
+
 TECHNIQUE
 * Loading external media assets: images and fonts
 * Working with motion: speed, direction, translation, easing, and interpolation
@@ -176,6 +180,7 @@ TOPIC
 * Functions and Modularity
 * Programming State Changes Part 1
 * Interface review - graphical buttons, overlay triggers, etc.
+
 TECHNIQUE
 * Creating user-defined functions
 * Function arguments and parameters
@@ -186,27 +191,32 @@ TECHNIQUE
 TOPIC
 * Review and Special Topics Related to Midterm (By Request)
 * Playtesting Midterm WIP
+
 TECHNIQUE
 * Review and special topics
 ### 10/29 - SESSION 8
 TOPIC
 * Midterm Project Presentations
+
 TECHNIQUE
 * Critique of Midterm Projects
 ### 11/5 - SESSION 9
 TOPIC
 * Iteration + Patterns
+
 TECHNIQUE
 * While and For loops
 ### 11/12 - SESSION 10
 TOPIC
 * Storing Data in Arrays
+
 TECHNIQUE
 * Working with Arrays
 ### 11/19 - SESSION 11
 TOPIC
 * Introduction to Object Oriented Programming
 * Introduction to Final Projects
+
 TECHNIQUE
 * Objects and classes
 * Constructor and methods
@@ -216,6 +226,7 @@ TOPIC
 * OOP "Remix" / OOP Review Continued
 * Working with Libraries
 * p5 Sound Library
+
 TECHNIQUE
 * Constructing and deconstructing OOP classes, Continued
 * Implementing libraries
@@ -223,6 +234,7 @@ TECHNIQUE
 TOPIC
 * Special Topic: Detecting Image Intersection and "Collision Detection" for Games
 * Special Topics TBD / Review
+
 TECHNIQUE
 * "Simple" and OOP collision techniques
 * TBD
