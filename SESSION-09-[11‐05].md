@@ -1,4 +1,4 @@
-## Due before our class on Tuesday, 11/12
+## Due before class on Tuesday, 11/12
 
 
 ### **Familiarize Yourself with the following...**            
