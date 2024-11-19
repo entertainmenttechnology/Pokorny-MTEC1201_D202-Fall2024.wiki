@@ -35,7 +35,7 @@ Integrate a coding technique that we have not covered in class into your project
 * Create a calendar of tasks. Outline the steps for completing the project, with a proposed week by week timeline, including what you intend to complete for WIP1 and WIP2. Include any potential research or demos to review, sketch iterations, and testing.  
 * Submit your proposal to me as a PDF via **DM on Discord** before our class on 11/26.  
   
-### **Due Dates:**
+****Due Dates:****
 ### Wednesday, 11/26 - Proposal due
 Submit your proposal to me as a PDF file via **DM on Discord**
 ### Wednesday, 12/3 - Work in Progress Draft 1 due
