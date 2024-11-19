@@ -22,7 +22,7 @@ This will be your final short study before we move into final projects!
 Save the completed sketch as "SS7-[FirstName + Last Initial]" (for example, "SS7-IanP"). Submit to our OpenProcessing Class Site "SS7" collection **before the beginning of class on 11/26**.      
 
 ### Final Project Proposal  
-See [final project requirements]() for details. Submit via DM on Discord **before the beginning of class 11/26.**   
+See [final project requirements](https://github.com/entertainmenttechnology/Pokorny-MTEC1201_D202-Fall2024/wiki/FINAL-PROJECT) for details. Submit via DM on Discord **before the beginning of class 11/26.**   
 
 ## **Supplemental/Optional:**  
 Review object oriented programming concepts from our class demos as well as these videos from the Coding Train:  
