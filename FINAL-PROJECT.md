@@ -36,13 +36,13 @@ Integrate a coding technique that we have not covered in class into your project
 * Submit your proposal to me as a PDF via **DM on Discord** before our class on 11/26.  
 
 **Due Dates:**
-### Wednesday, 11/26 - Proposal due
+### Tuesday, 11/26 - Proposal due
 Submit your proposal to me as a PDF file via **DM on Discord**
-### Wednesday, 12/3 - Work in Progress Draft 1 due
+### Tuesday, 12/3 - Work in Progress Draft 1 due
 This sketch must be runnable. You can work on any aspect of your final project, and not all requirements need to be included for the WIP. The WIP should show about a week's worth of development towards the final project (at least 3-5 hours spent outside of class). Save the completed sketch as "Final-WIP1-[FirstName + Last Initial]" (for example, "Final-WIP1_IanP"). Submit to our OpenProcessing class site "Final WIP1" collection.    
-### Wednesday, 12/10 - Work in Progress Draft 2 due
+### Tuesday, 12/10 - Work in Progress Draft 2 due
 Again, this sketch should show about a week's worth of additional development towards the final (at least 3-5 hours spent outside of class) and must be runnable. Save the completed sketch as "Final-WIP2-[FirstName + Last Initial]" (for example, "Final-WIP2-IanP"). Submit to our OpenProcessing class site "Final WIP2" collection. 
-### Wednesday, 12/17 Final Projects due
+### Tuesday, 12/17 Final Projects due
 Save the completed sketch with file name "Final-[FirstName + Last Initial]" (for example, "Final-IanP"). Submit to our OpenProcessing class site "Final Projects" collection.     
   
    
